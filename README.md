@@ -1,6 +1,24 @@
 
 # 🏦 Loan Approval Prediction System
 
+
+## 🚀 Live Application
+
+Try the application here:
+
+[**Loan Approval Prediction App**](https://loan-approval-prediction-2jzpxzajxroq6ebw2uvc24.streamlit.app/)
+
+## 📸 Application Screenshots
+
+### Home Page
+![Application Home Page](screenshots/home.png)
+
+### Loan Approved
+![Loan Approved Result](screenshots/approved.png)
+
+### Loan Rejected
+![Loan Rejected Result](screenshots/rejected.png)
+
 ## 📌 Project Overview
 The Loan Approval Prediction System is a Machine Learning project that predicts whether a loan application is likely to be approved or rejected based on applicant information.
 
